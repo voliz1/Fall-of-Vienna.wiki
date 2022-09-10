@@ -4,7 +4,7 @@ Very Basic Overview [(DP) = divergence point]
 * (DP) Ottomans conquer Vienna in 1683, Austria ceases to be a strong player in the HRE
 * the Austrian lands are eventually conquered by Brandenburg, the rising power of the HRE
 * (DP) Sweden wins the Great Northern War
-* (DP) Mexico successfully secedes from Mexico sometime in 1720
+* (DP) Mexico successfully secedes from Mexico in 1720
 * Polish-Lithuanian Commonwealth survives to 1836
 * in the late 18th century, the Brandenburger monarchy is overthrown and a republic is established
 * * the republic tries to conquer the rest of Europe, eventually fails
