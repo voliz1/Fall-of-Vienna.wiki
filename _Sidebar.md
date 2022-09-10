@@ -1,2 +1,3 @@
-* [[Home]]
-* [[Lore]]
+[[Home]]
+
+[[Lore]]
