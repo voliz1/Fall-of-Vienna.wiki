@@ -1,1 +1,1 @@
-Welcome to the Fall-of-Vienna wiki!
+Welcome to the _Fall-of-Vienna_ wiki! Fall of Vienna is an alternate history mod for Victoria II by Paradox Interactive that explores a world where Vienna fell to the Ottomans. This wiki will attempt to store important information about the mod.
